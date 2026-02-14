@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Path Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="blob"></div>
+    <div class="container">
+        <input type="checkbox" id="nav-frontend" class="nav-check">
+        <input type="checkbox" id="nav-backend" class="nav-check">
+
+        <header class="main-header">
+            <h1>Skill Path <span>Explorer</span></h1>
+            <p>Технология дүйнөсүнө кадам таштаңыз</p>
+        </header>
+
+        <div class="main-menu">
+            <label for="nav-frontend" class="card">
+                <div class="icon">🎨</div>
+                <h2>Frontend</h2>
+                <p>Сайттын сырткы көрүнүшү</p>
+            </label>
+            <label for="nav-backend" class="card">
+                <div class="icon">⚙️</div>
+                <h2>Backend</h2>
+                <p>Сервер жана базалар</p>
+            </label>
+        </div>
+
+        <div class="roadmap-section" id="frontend-path">
+            <label for="nav-frontend" class="back-link">← Менюга кайтуу</label>
+            <h2>Frontend Жолу</h2>
+            
+            <div class="step-box">
+                <input type="checkbox" id="fs1" class="step-check">
+                <label for="fs1" class="step-header">1. HTML5 & CSS3</label>
+                <div class="step-content">
+                    <p>Сайттын скелети жана дизайны. Бул жерден сиз Flexbox, Grid жана адаптивдүүлүктү үйрөнөсүз.</p>
+                    <a href="https://developer.mozilla.org/ru/docs/Learn/CSS" target="_blank">Окуу булагы →</a>
+                </div>
+            </div>
+
+            <div class="step-box">
+                <input type="checkbox" id="fs2" class="step-check">
+                <label for="fs2" class="step-header">2. JavaScript (ES6+)</label>
+                <div class="step-content">
+                    <p>Эң негизги тил. Логика, функциялар жана маалыматтар менен иштөөнү үйрөнөсүз.</p>
+                    <a href="https://learn.javascript.ru/" target="_blank">Окуу булагы →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="roadmap-section" id="backend-path">
+            <label for="nav-backend" class="back-link">← Менюга кайтуу</label>
+            <h2>Backend Жолу</h2>
+            
+            <div class="step-box">
+                <input type="checkbox" id="bs1" class="step-check">
+                <label for="bs1" class="step-header">1. Node.js / Python</label>
+                <div class="step-content">
+                    <p>Сервердик тилдер. Маалыматтарды иштетүү жана коопсуздукту камсыздоо.</p>
+                    <a href="https://nodejs.org/" target="_blank">Окуу булагы →</a>
+                </div>
+            </div>
+
+            <div class="step-box">
+                <input type="checkbox" id="bs2" class="step-check">
+                <label for="bs2" class="step-header">2. Databases (SQL)</label>
+                <div class="step-content">
+                    <p>Маалыматтар базасы. Колдонуучунун маалыматтарын сактоо жана издөө.</p>
+                    <a href="https://www.postgresql.org/" target="_blank">Окуу булагы →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
